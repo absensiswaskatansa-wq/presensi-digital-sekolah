@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Arahkan /api/*.php ke /endpoints/*.php pada Apache localhost
+RewriteRule ^api/([a-zA-Z0-9_-]+\.php)$ endpoints/$1 [L,QSA]
+
+# Blokir akses browser ke file sensitif
+<FilesMatch "^(\.env|database\.sql|vercel\.json|\.vercelignore)$">
+    Require all denied
+</FilesMatch>
+

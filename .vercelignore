@@ -1,0 +1,8 @@
+.git
+.vercel
+.env
+.htaccess
+uploads/
+*.log
+VERCEL_DEPLOY.md
+
